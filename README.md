@@ -1,0 +1,2 @@
+# CROP-DISEASE-DETECTION-USING--PRETRAINED-MODELS
+AI Crop Disease Detection System is a web application that identifies crop diseases using AI and image processing. Users upload a crop leaf image or use a live camera.The system analyzes the image using a trained deep learning model and predicts the disease. It uses HTML,CSS,JavaScript for frontend and Flask (Python) for backend to display results.
